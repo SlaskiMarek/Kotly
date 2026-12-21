@@ -1,0 +1,464 @@
+Monitorowanie procesu wytwarzania pary technologicznej
+Dane zbierane dla 3 kotlow
+Start: 2026-12-20 23:39:09
+
+2026-12-20 23:39:09 | Kociol 1 | Proces: WYL -> ZAL
+2026-12-20 23:39:09 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-20 23:39:29 | Kociol 2 | Proces: WYL -> ZAL
+2026-12-20 23:39:29 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-20 23:39:49 | Kociol 3 | Proces: WYL -> ZAL
+2026-12-20 23:39:49 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-20 23:40:26 | Kociol 1 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:40:33 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:40:34 | Kociol 1 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:40:34 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:40:42 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:40:43 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:40:45 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:40:49 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:40:51 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:40:53 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:40:54 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:40:54 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:40:58 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:41:00 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:41:00 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:41:02 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:41:09 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:41:12 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:41:12 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:41:19 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:41:22 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:41:29 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:41:32 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:41:34 | Kociol 1 | Klapa kotla: OK -> AWARIA
+2026-12-20 23:41:42 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:41:44 | Kociol 1 | Klapa kotla: AWARIA -> OK
+2026-12-20 23:41:56 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:42:01 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:42:16 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:42:19 | Kociol 2 | Klapa kotla: OK -> AWARIA
+2026-12-20 23:42:29 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-20 23:42:29 | Kociol 2 | Klapa kotla: AWARIA -> OK
+2026-12-20 23:42:49 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-20 23:43:04 | Kociol 3 | Klapa kotla: OK -> AWARIA
+2026-12-20 23:43:09 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-20 23:43:13 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:43:14 | Kociol 3 | Klapa kotla: AWARIA -> OK
+2026-12-20 23:43:23 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:43:30 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:43:42 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:43:53 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:43:54 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:44:02 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:44:05 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:44:09 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:44:11 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:44:14 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:44:14 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:44:18 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:44:20 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:44:22 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:44:29 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:44:32 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:44:39 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:44:42 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:44:49 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:44:52 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:45:02 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:45:16 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:45:21 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:45:38 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:45:49 | Kociol 1 | Proces: ZAL -> WYL
+2026-12-20 23:46:00 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:46:09 | Kociol 2 | Proces: ZAL -> WYL
+2026-12-20 23:46:12 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:46:29 | Kociol 3 | Proces: ZAL -> WYL
+2026-12-20 23:49:09 | Kociol 1 | Proces: WYL -> ZAL
+2026-12-20 23:49:09 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-20 23:49:29 | Kociol 2 | Proces: WYL -> ZAL
+2026-12-20 23:49:29 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-20 23:49:49 | Kociol 3 | Proces: WYL -> ZAL
+2026-12-20 23:49:49 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-20 23:50:33 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:50:33 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:50:37 | Kociol 1 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:50:42 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:50:45 | Kociol 1 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:50:45 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:50:49 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:50:50 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:50:54 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:50:54 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:50:54 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:50:58 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:51:00 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:51:02 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:51:04 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:51:09 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:51:11 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:51:11 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:51:19 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:51:22 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:51:23 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:51:29 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:51:32 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:51:34 | Kociol 1 | Klapa kotla: OK -> AWARIA
+2026-12-20 23:51:42 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:51:44 | Kociol 1 | Klapa kotla: AWARIA -> OK
+2026-12-20 23:51:55 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:52:01 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:52:15 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:52:29 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-20 23:52:49 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-20 23:53:09 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-20 23:53:24 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:53:34 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:53:41 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:53:52 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:53:53 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:53:54 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:54:02 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:54:05 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:54:09 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:54:10 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:54:14 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:54:15 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-20 23:54:18 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:54:20 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-20 23:54:22 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:54:29 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:54:32 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:54:39 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:54:42 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-20 23:54:49 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-20 23:54:52 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:55:02 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:55:16 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:55:21 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-20 23:55:36 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-20 23:55:49 | Kociol 1 | Proces: ZAL -> WYL
+2026-12-20 23:56:09 | Kociol 2 | Proces: ZAL -> WYL
+2026-12-20 23:56:11 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-20 23:56:23 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-20 23:56:29 | Kociol 3 | Proces: ZAL -> WYL
+2026-12-20 23:57:31 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA (UWAGA: proces wylaczony)
+2026-12-20 23:57:49 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-20 23:59:09 | Kociol 1 | Proces: WYL -> ZAL
+2026-12-20 23:59:09 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-20 23:59:29 | Kociol 2 | Proces: WYL -> ZAL
+2026-12-20 23:59:29 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-20 23:59:49 | Kociol 3 | Proces: WYL -> ZAL
+2026-12-20 23:59:49 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-21 00:00:32 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:00:34 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:00:42 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:00:45 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:00:48 | Kociol 1 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:00:49 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:00:50 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:00:54 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:00:54 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:00:56 | Kociol 1 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:00:58 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:01:00 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:01:01 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:01:05 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:01:09 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:01:12 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:01:15 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:01:19 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:01:22 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:01:22 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:01:29 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:01:31 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:01:34 | Kociol 1 | Klapa kotla: OK -> AWARIA
+2026-12-21 00:01:34 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:01:42 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:01:44 | Kociol 1 | Klapa kotla: AWARIA -> OK
+2026-12-21 00:01:55 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:02:01 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:02:16 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:02:19 | Kociol 2 | Klapa kotla: OK -> AWARIA
+2026-12-21 00:02:29 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-21 00:02:29 | Kociol 2 | Klapa kotla: AWARIA -> OK
+2026-12-21 00:02:49 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-21 00:03:09 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-21 00:03:35 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:03:45 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:03:52 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:03:53 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:03:54 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:04:02 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:04:04 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:04:05 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:04:09 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:04:09 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:04:14 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:04:15 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:04:18 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:04:20 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:04:21 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:04:29 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:04:33 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:04:39 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:04:41 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:04:49 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:04:52 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:05:02 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:05:15 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:05:21 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:05:36 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:05:49 | Kociol 1 | Proces: ZAL -> WYL
+2026-12-21 00:06:09 | Kociol 2 | Proces: ZAL -> WYL
+2026-12-21 00:06:22 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:06:29 | Kociol 3 | Proces: ZAL -> WYL
+2026-12-21 00:06:34 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:07:31 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA (UWAGA: proces wylaczony)
+2026-12-21 00:07:49 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:09:09 | Kociol 1 | Proces: WYL -> ZAL
+2026-12-21 00:09:09 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-21 00:09:29 | Kociol 2 | Proces: WYL -> ZAL
+2026-12-21 00:09:29 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-21 00:09:49 | Kociol 3 | Proces: WYL -> ZAL
+2026-12-21 00:09:49 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-21 00:10:33 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:10:33 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:10:42 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:10:45 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:10:49 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:10:50 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:10:54 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:10:55 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:10:58 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:10:59 | Kociol 1 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:11:00 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:11:02 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:11:07 | Kociol 1 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:11:09 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:11:12 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:11:16 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:11:19 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:11:22 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:11:26 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:11:29 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:11:31 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:11:33 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:11:34 | Kociol 1 | Klapa kotla: OK -> AWARIA
+2026-12-21 00:11:42 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:11:44 | Kociol 1 | Klapa kotla: AWARIA -> OK
+2026-12-21 00:11:45 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:11:55 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:12:01 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:12:16 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:12:29 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-21 00:12:49 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-21 00:13:04 | Kociol 3 | Klapa kotla: OK -> AWARIA
+2026-12-21 00:13:09 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-21 00:13:14 | Kociol 3 | Klapa kotla: AWARIA -> OK
+2026-12-21 00:13:46 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:13:53 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:13:54 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:13:56 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:14:02 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:14:03 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:14:05 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:14:09 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:14:11 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:14:14 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:14:14 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:14:15 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:14:18 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:14:20 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:14:21 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:14:29 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:14:33 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:14:39 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:14:42 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:14:49 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:14:50 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:15:02 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:15:15 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:15:21 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:15:36 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:15:49 | Kociol 1 | Proces: ZAL -> WYL
+2026-12-21 00:16:09 | Kociol 2 | Proces: ZAL -> WYL
+2026-12-21 00:16:29 | Kociol 3 | Proces: ZAL -> WYL
+2026-12-21 00:16:33 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:16:45 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:17:31 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA (UWAGA: proces wylaczony)
+2026-12-21 00:17:49 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:18:09 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:18:11 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA (UWAGA: proces wylaczony)
+2026-12-21 00:18:29 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:18:29 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:19:09 | Kociol 1 | Proces: WYL -> ZAL
+2026-12-21 00:19:09 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-21 00:19:29 | Kociol 2 | Proces: WYL -> ZAL
+2026-12-21 00:19:29 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-21 00:19:49 | Kociol 3 | Proces: WYL -> ZAL
+2026-12-21 00:19:49 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-21 00:20:34 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:20:34 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:20:42 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:20:45 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:20:49 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:20:50 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:20:54 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:20:54 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:20:58 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:21:00 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:21:01 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:21:09 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:21:10 | Kociol 1 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:21:13 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:21:18 | Kociol 1 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:21:19 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:21:22 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:21:27 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:21:29 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:21:31 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:21:34 | Kociol 1 | Klapa kotla: OK -> AWARIA
+2026-12-21 00:21:37 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:21:42 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:21:44 | Kociol 1 | Klapa kotla: AWARIA -> OK
+2026-12-21 00:21:44 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:21:55 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:21:56 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:22:01 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:22:16 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:22:19 | Kociol 2 | Klapa kotla: OK -> AWARIA
+2026-12-21 00:22:29 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-21 00:22:29 | Kociol 2 | Klapa kotla: AWARIA -> OK
+2026-12-21 00:22:49 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-21 00:23:09 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-21 00:23:53 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:23:55 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:23:57 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:24:03 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:24:05 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:24:07 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:24:09 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:24:11 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:24:14 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:24:14 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:24:14 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:24:18 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:24:20 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:24:22 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:24:26 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:24:29 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:24:33 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:24:39 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:24:42 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:24:49 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:24:50 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:25:02 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:25:16 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:25:21 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:25:35 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:25:49 | Kociol 1 | Proces: ZAL -> WYL
+2026-12-21 00:26:09 | Kociol 2 | Proces: ZAL -> WYL
+2026-12-21 00:26:29 | Kociol 3 | Proces: ZAL -> WYL
+2026-12-21 00:26:44 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:26:56 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:28:09 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:28:11 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA (UWAGA: proces wylaczony)
+2026-12-21 00:28:29 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:28:29 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:29:09 | Kociol 1 | Proces: WYL -> ZAL
+2026-12-21 00:29:09 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-21 00:29:29 | Kociol 2 | Proces: WYL -> ZAL
+2026-12-21 00:29:29 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-21 00:29:49 | Kociol 3 | Proces: WYL -> ZAL
+2026-12-21 00:29:49 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-21 00:30:34 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:30:35 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:30:42 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:30:45 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:30:49 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:30:49 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:30:54 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:30:54 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:30:58 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:31:00 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:31:02 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:31:09 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:31:12 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:31:19 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:31:21 | Kociol 1 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:31:22 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:31:29 | Kociol 1 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:31:29 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:31:31 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:31:34 | Kociol 1 | Klapa kotla: OK -> AWARIA
+2026-12-21 00:31:38 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:31:42 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:31:44 | Kociol 1 | Klapa kotla: AWARIA -> OK
+2026-12-21 00:31:48 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:31:54 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:31:55 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:32:01 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:32:07 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:32:17 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:32:29 | Kociol 1 | Grzalki: WYL -> ZAL
+2026-12-21 00:32:49 | Kociol 2 | Grzalki: WYL -> ZAL
+2026-12-21 00:33:09 | Kociol 3 | Grzalki: WYL -> ZAL
+2026-12-21 00:33:53 | Kociol 2 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:33:54 | Kociol 1 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:34:02 | Kociol 1 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:34:05 | Kociol 1 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:34:08 | Kociol 2 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:34:09 | Kociol 1 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:34:11 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:34:14 | Kociol 1 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:34:14 | Kociol 2 | Przekroczone cisnienie: OK -> AWARIA
+2026-12-21 00:34:18 | Kociol 2 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:34:18 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:34:20 | Kociol 2 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:34:22 | Kociol 1 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:34:25 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:34:29 | Kociol 2 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:34:31 | Kociol 1 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:34:37 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:34:39 | Kociol 2 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:34:42 | Kociol 3 | Przekroczona temperatura: OK -> AWARIA
+2026-12-21 00:34:49 | Kociol 3 | Grzalki: ZAL -> WYL (UWAGA: grzalki wylaczone przy przekroczonym limicie)
+2026-12-21 00:34:51 | Kociol 2 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:35:01 | Kociol 3 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:35:16 | Kociol 2 | Przekroczona temperatura: AWARIA -> OK
+2026-12-21 00:35:21 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:35:37 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+2026-12-21 00:35:49 | Kociol 1 | Proces: ZAL -> WYL
+2026-12-21 00:36:09 | Kociol 2 | Proces: ZAL -> WYL
+2026-12-21 00:36:29 | Kociol 3 | Proces: ZAL -> WYL
+2026-12-21 00:36:55 | Kociol 3 | Obecnosc w strefie: OK -> AWARIA
+2026-12-21 00:37:07 | Kociol 3 | Obecnosc w strefie: AWARIA -> OK
+2026-12-21 00:38:09 | Kociol 3 | Zawor bezpieczenstwa: OK -> AWARIA
+2026-12-21 00:38:11 | Kociol 3 | Przekroczone cisnienie: OK -> AWARIA (UWAGA: proces wylaczony)
+2026-12-21 00:38:29 | Kociol 3 | Zawor bezpieczenstwa: AWARIA -> OK
+2026-12-21 00:38:29 | Kociol 3 | Przekroczone cisnienie: AWARIA -> OK
+
+=== PODSUMOWANIE KOTLOW ===
+Kociol 1 | uruchomien: 6 | zalaczen grzalek: 12 | bledow: 51
+  Temp  min: 452 | srednia: 1514 | max: 3508
+  Press min: 353 | srednia: 1105 | max: 3481
+Kociol 2 | uruchomien: 6 | zalaczen grzalek: 12 | bledow: 54
+  Temp  min: 454 | srednia: 1867 | max: 3529
+  Press min: 354 | srednia: 1448 | max: 3495
+Kociol 3 | uruchomien: 6 | zalaczen grzalek: 12 | bledow: 59
+  Temp  min: 453 | srednia: 1181 | max: 3503
+  Press min: 355 | srednia: 1793 | max: 3526
+
+Zakonczenie procesu: 2026-12-21 00:39:08
+
+=== PODSUMOWANIE ZBIORCZE ===
+Wszystkich zdarzen awaryjnych: 164
+Kotly wg liczby wszystkich zdarzen (malejaco): K3=59 K2=54 K1=51
+
+Zdarzenia wg typu:
+Obecnosc w strefie (razem 36): K3=18 K2=12 K1=6
+Zawor bezpieczenstwa (razem 39): K1=13 K2=13 K3=13
+Klapa kotla (razem 11): K1=6 K2=3 K3=2
+Przekroczona temperatura (razem 39): K1=13 K2=13 K3=13
+Przekroczone cisnienie (razem 39): K1=13 K2=13 K3=13
